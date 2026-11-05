@@ -1,10 +1,10 @@
 {
   "status": "ok",
   "process": "paper_fail_closed",
-  "sha": "256d805b1d1a9616d0ab131fff8b26c0742d2f56",
+  "sha": "69759f725ae92eb957f0d111577d2840f117c47a",
   "environment": "testnet",
   "component": "data-worker",
-  "built_at": "2026-10-28T06:33:00Z",
+  "built_at": "2026-11-05T03:35:00Z",
   "process_host": {
     "instance_id": "i-078ea43842828b525",
     "vpc_id": "vpc-0b314c3d93fdc836a",
