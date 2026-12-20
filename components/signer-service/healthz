@@ -2,10 +2,10 @@
   "status": "configured",
   "scope": "static_snapshot",
   "process": "paper_fail_closed",
-  "sha": "c8003db314c74644f50d7dc9e2980adcfcb05ccc",
+  "sha": "634e8984247ebe4de4ddfa3b54b3262cc442f544",
   "environment": "testnet",
   "component": "signer-service",
-  "built_at": "2026-12-20T11:22:56Z",
+  "built_at": "2026-12-20T15:37:29Z",
   "process_host": {
     "instance_id": "i-078ea43842828b525",
     "vpc_id": "vpc-0b314c3d93fdc836a",
