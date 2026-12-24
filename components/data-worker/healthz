@@ -2,10 +2,10 @@
   "status": "configured",
   "scope": "static_snapshot",
   "process": "paper_fail_closed",
-  "sha": "a849a18e0240a034655bcd6164325bd6e267b26d",
+  "sha": "6e0c8cb95a102cce330ad4b1860b71edc7928439",
   "environment": "testnet",
   "component": "data-worker",
-  "built_at": "2026-12-24T07:20:34Z",
+  "built_at": "2026-12-24T07:49:56Z",
   "process_host": {
     "instance_id": "i-078ea43842828b525",
     "vpc_id": "vpc-0b314c3d93fdc836a",
